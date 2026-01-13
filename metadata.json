@@ -1,0 +1,7 @@
+{
+  "name": "Morning Grace: The Encounter",
+  "description": "A meditative experience to discover and reflect on your daily spiritual word through a serene and immersive UI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
